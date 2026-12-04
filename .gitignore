@@ -12,3 +12,13 @@ learning_log/
 
 # macOS
 .DS_Store
+
+# Lecture 05: search databases regenerated from the materials
+.cache/rag/
+
+# Lecture 08: local MLflow data
+.cache/mlflow/
+mlflow.db
+mlruns/
+mlartifacts/
+
