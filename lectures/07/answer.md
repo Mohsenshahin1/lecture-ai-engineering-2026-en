@@ -135,3 +135,12 @@ Lambda logs (answer text shortened with "..."; account ID redacted):
 
   In B each question carries the earlier questions and answers as history. CloudFront, S3, Cognito and the state bucket are not included.
 - Where you used AI and what you verified yourself: I used Claude to explain the steps and to help write this answer (the access explanation, the role mapping and the cost calculation). I ran every command myself and checked the plan, the apply, the 401, the Lambda logs and `terraform state list` from my own terminal output.
+
+
+
+
+## Cleanup
+
+- Cleanup status: done on 2026-12-10
+- Final terraform destroy line: Destroy complete! Resources: 36 destroyed.
+- Final state bucket deletion line: Deleted bucket simplechat-tfstate-<ACCOUNT_ID>-us-east-1.
